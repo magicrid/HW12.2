@@ -25,6 +25,8 @@ int main()
             std::cout << mass[i] << " ";
         }
 
+        delete[] mass;
+
     }
     else
     {
